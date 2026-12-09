@@ -78,9 +78,10 @@ git commit -m "Add project charter in docs/project-charter.md"
 
 GitHub bilan bog'lash va masofaviy serverga yuklash buyruqlari:
 ```bash
-git remote add origin https://github.com/<username>/avtoservis-boshqaruv-tizimi.git
+git remote add origin https://github.com/palatakadastr58-crypto/avtoservis-boshqaruv-tizimi.git
 git push -u origin main
 ```
+Repozitoriy manzili: https://github.com/palatakadastr58-crypto/avtoservis-boshqaruv-tizimi
 
 ### 8-qadam. GitHub Issues va Labellar
 GitHub Issues bo'limida loyiha vazifalari uchun 2 ta label (`feature`, `documentation`) va 5 ta vazifa (Issue) tayyorlandi (batafsil ro'yxat 4-bo'limning 9-topshirig'ida keltirilgan).
@@ -129,7 +130,8 @@ GitHub Issues bo'limida loyiha vazifalari uchun 2 ta label (`feature`, `document
 ### 5-topshiriq. GitHub'da mavzu bo'yicha alohida repozitoriy yaratish
 GitHub'da `avtoservis-boshqaruv-tizimi` nomli yangi repozitoriy yaratish tartibi:
 - `New repository` → Repository name: `avtoservis-boshqaruv-tizimi` → Description: *"Avtomobillar, mijozlar, ta'mirlash ishlari, ehtiyot qismlar va to'lovlarni boshqarish tizimi"* → `Public` (yoki `Private`) → `Create repository`.
-- Lokal repozitoriy bilan bog'lash: `git remote add origin https://github.com/<username>/avtoservis-boshqaruv-tizimi.git`.
+- Lokal repozitoriy bilan bog'lash: `git remote add origin https://github.com/palatakadastr58-crypto/avtoservis-boshqaruv-tizimi.git`.
+- Repozitoriy havolasi: https://github.com/palatakadastr58-crypto/avtoservis-boshqaruv-tizimi
 
 ### 6-topshiriq. `README.md` fayli tarkibi
 Loyiha ildizidagi [`README.md`](../README.md) fayliga quyidagi majburiy bo'limlar kiritildi:

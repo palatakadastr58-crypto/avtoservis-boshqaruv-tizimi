@@ -93,8 +93,8 @@ Loyiha vazifalarini kuzatish uchun GitHub Issues bo'limida 2 ta asosiy label (`f
 
 | № | Issue sarlavhasi | Label | Holati / Havola (GitHub'ga joylangach to'ldiriladi) |
 |---|---|---|---|
-| 1 | `[Auth] Login sahifasi va foydalanuvchi rollarini sozlash` | `feature` | `https://github.com/<username>/avtoservis-boshqaruv-tizimi/issues/1` |
-| 2 | `[Mijoz/Avto] Mijozlar va avtomobillar bazasini yaratish` | `feature` | `https://github.com/<username>/avtoservis-boshqaruv-tizimi/issues/2` |
-| 3 | `[Ta'mirlash] Ta'mirlash buyurtmalari (buyurtma-naryad) modulini yaratish` | `feature` | `https://github.com/<username>/avtoservis-boshqaruv-tizimi/issues/3` |
-| 4 | `[Ombor] Ehtiyot qismlar hisobi va qoldiq nazorati` | `feature` | `https://github.com/<username>/avtoservis-boshqaruv-tizimi/issues/4` |
-| 5 | `[Moliya] To'lovlarni qayd etish, chek va hujjatlashtirish` | `feature`, `documentation` | `https://github.com/<username>/avtoservis-boshqaruv-tizimi/issues/5` |
+| 1 | `[Auth] Login sahifasi va foydalanuvchi rollarini sozlash` | `feature` | `https://github.com/palatakadastr58-crypto/avtoservis-boshqaruv-tizimi/issues/1` |
+| 2 | `[Mijoz/Avto] Mijozlar va avtomobillar bazasini yaratish` | `feature` | `https://github.com/palatakadastr58-crypto/avtoservis-boshqaruv-tizimi/issues/2` |
+| 3 | `[Ta'mirlash] Ta'mirlash buyurtmalari (buyurtma-naryad) modulini yaratish` | `feature` | `https://github.com/palatakadastr58-crypto/avtoservis-boshqaruv-tizimi/issues/3` |
+| 4 | `[Ombor] Ehtiyot qismlar hisobi va qoldiq nazorati` | `feature` | `https://github.com/palatakadastr58-crypto/avtoservis-boshqaruv-tizimi/issues/4` |
+| 5 | `[Moliya] To'lovlarni qayd etish, chek va hujjatlashtirish` | `feature`, `documentation` | `https://github.com/palatakadastr58-crypto/avtoservis-boshqaruv-tizimi/issues/5` |

@@ -31,7 +31,7 @@ Loyihani lokal kompyuterga yuklab olish va sozlash uchun quyidagi qadamlarni baj
 
 1. **Repozitoriyani klonlash:**
    ```bash
-   git clone https://github.com/<username>/avtoservis-boshqaruv-tizimi.git
+   git clone https://github.com/palatakadastr58-crypto/avtoservis-boshqaruv-tizimi.git
    cd avtoservis-boshqaruv-tizimi
    ```
 
