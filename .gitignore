@@ -1,0 +1,41 @@
+# Maxfiy kalitlar va muhit fayllari
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+secrets/
+config/secrets.json
+
+# Vaqtinchalik va log fayllar
+*.tmp
+*.temp
+*.log
+*.bak
+*.swp
+*.swo
+*~
+logs/
+
+# Operatsion tizim fayllari
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE va matn muharrirlari
+.vscode/
+.idea/
+*.sublime-workspace
+
+# Paketlar va kesh (Python / Node.js)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+dist/
+build/
+
+# Lokal ma'lumotlar bazasi fayllari
+*.db
+*.sqlite3
