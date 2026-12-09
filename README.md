@@ -59,6 +59,7 @@ Tizim rollarga asoslangan kirish huquqi bilan ishlaydi:
 
 ### Hujjatlar
 - Loyiha xartiyasi: [`docs/project-charter.md`](docs/project-charter.md)
+- Texnik topshiriq (TZ): [`docs/texnik-topshiriq.md`](docs/texnik-topshiriq.md)
 - L1 Laboratoriya hisoboti: [`docs/L1-hisobot.md`](docs/L1-hisobot.md)
 
 ---
