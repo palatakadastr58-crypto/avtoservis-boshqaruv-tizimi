@@ -62,9 +62,11 @@ Tizim rollarga asoslangan kirish huquqi bilan ishlaydi:
 - Texnik topshiriq (TZ): [`docs/texnik-topshiriq.md`](docs/texnik-topshiriq.md)
 - Product Backlog (L2): [`docs/product-backlog.md`](docs/product-backlog.md)
 - Sprint 1 Rejasi (L3): [`docs/sprint-1.md`](docs/sprint-1.md)
+- WBS, Gantt va Risk registri (L4): [`docs/gantt-and-risks.md`](docs/gantt-and-risks.md)
 - L1 Laboratoriya hisoboti: [`docs/L1-hisobot.md`](docs/L1-hisobot.md)
 - L2 Laboratoriya hisoboti: [`docs/L2-hisobot.md`](docs/L2-hisobot.md)
 - L3 Laboratoriya hisoboti: [`docs/L3-hisobot.md`](docs/L3-hisobot.md)
+- L4 Laboratoriya hisoboti: [`docs/L4-hisobot.md`](docs/L4-hisobot.md)
 
 ---
 
