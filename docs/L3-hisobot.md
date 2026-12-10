@@ -106,22 +106,27 @@ git commit -m "ABT-7: resolve merge conflict from main in feature/login"  # 11bf
 ```
 
 ### 9-topshiriq. Pull Request ochish va Review izohi
+- **PR havolasi:** https://github.com/palatakadastr58-crypto/avtoservis-boshqaruv-tizimi/pull/6
 - **PR sarlavhasi:** `ABT-7: Add login module specification and checklist (#1)`
-- **Yo'nalish:** `feature/login` → `main`
-- **PR tavsifi:** `Jira: ABT-7`, `GitHub Issue: #1` (Closes `#1`). Login formasi, 4 ta rol bo'yicha ruxsatlar (`403 Forbidden`) va Acceptance Criteria ro'yxati kiritildi.
+- **Yo'nalish:** `feature/login` → `main` (Merge commiti: `639e63f`, Issue `#1` avtomatik yopildi)
+- **PR tavsifi:** `Jira: ABT-7`, `Closes #1`. Login formasi, 4 ta rol bo'yicha ruxsatlar (`403 Forbidden`) va Acceptance Criteria ro'yxati kiritildi.
 - **Review izohi:** *«Review: Login validatsiyasi va 403 xato qaytarish shartlari aniq yozilgan; conflict to'g'ri hal qilingan, merge qilishga tayyor (LGTM).»*
 
 ### 10-topshiriq. PR merge, Sprint Board va Git tarixi
-Git branch va merge tarixi (`git log --graph --oneline --decorate`):
+Git branch va PR merge tarixi (`git log --graph --oneline --decorate`):
 ```text
-*   11bfa03 (HEAD -> feature/login) ABT-7: resolve merge conflict from main in feature/login
+*   639e63f (HEAD -> main, origin/main) Merge pull request #6 from palatakadastr58-crypto/feature/login
 |\  
-| * 5cfdc33 (main) ABT: update auth-module status on main
-* | 16c7596 ABT-7: add login acceptance checklist
-* | e5f1f47 ABT-7: add login form and role validation details
+| *   11bfa03 (origin/feature/login, feature/login) ABT-7: resolve merge conflict from main in feature/login
+| |\  
+| * | 16c7596 ABT-7: add login acceptance checklist
+| * | e5f1f47 ABT-7: add login form and role validation details
+* | | b20b75b Add L3 Scrum Sprint 1, branch conflict, and PR laboratory report (MD & DOCX)
+| |/  
+|/|   
+* | 5cfdc33 ABT: update auth-module status on main
 |/  
 * be5df83 ABT: add Sprint 1 plan and initial auth module draft on main
-* 438ee78 (origin/main, origin/HEAD) Add L2 Product Backlog, Planning Poker, and laboratory report (MD & DOCX)
 ```
 
 > *Skrinshotlar (topshirishda ilova qilinadi):*  
