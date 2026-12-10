@@ -61,8 +61,10 @@ Tizim rollarga asoslangan kirish huquqi bilan ishlaydi:
 - Loyiha xartiyasi: [`docs/project-charter.md`](docs/project-charter.md)
 - Texnik topshiriq (TZ): [`docs/texnik-topshiriq.md`](docs/texnik-topshiriq.md)
 - Product Backlog (L2): [`docs/product-backlog.md`](docs/product-backlog.md)
+- Sprint 1 Rejasi (L3): [`docs/sprint-1.md`](docs/sprint-1.md)
 - L1 Laboratoriya hisoboti: [`docs/L1-hisobot.md`](docs/L1-hisobot.md)
 - L2 Laboratoriya hisoboti: [`docs/L2-hisobot.md`](docs/L2-hisobot.md)
+- L3 Laboratoriya hisoboti: [`docs/L3-hisobot.md`](docs/L3-hisobot.md)
 
 ---
 
