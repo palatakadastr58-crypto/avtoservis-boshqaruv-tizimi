@@ -20,11 +20,14 @@ def test_calculate_order_total_rejects_negative_and_string():
         calculate_order_total("150000", 50000)
 
 
-def test_bool_values_rejected():
+def test_bool_and_none_values_rejected():
     assert is_valid_non_negative(True) is False
     assert is_valid_non_negative(False) is False
+    assert is_valid_non_negative(None) is False
     with pytest.raises(ValueError):
         calculate_order_total(True, 10000)
+    with pytest.raises(ValueError):
+        calculate_order_total(None, 10000)
 
 
 def test_can_allocate_part_normal_and_exact_stock():

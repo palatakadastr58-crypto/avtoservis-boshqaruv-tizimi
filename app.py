@@ -2,9 +2,8 @@
 
 
 def is_valid_non_negative(value) -> bool:
-    """Qiymat manfiy bo'lmagan son ekanligini tekshiradi."""
-    # ATAYLAB XATO (L5 Failed CI uchun): bool tekshiruvi (not isinstance(value, bool)) tushirib qoldirilgan!
-    return isinstance(value, (int, float)) and value >= 0
+    """Qiymat manfiy bo'lmagan son ekanligini tekshiradi (bool rad etiladi)."""
+    return isinstance(value, (int, float)) and not isinstance(value, bool) and value >= 0
 
 
 def calculate_order_total(labor_cost, parts_cost) -> float:
@@ -20,8 +19,7 @@ def can_allocate_part(stock_qty, requested_qty) -> bool:
         return False
     if requested_qty == 0:
         return False
-    # ATAYLAB XATO (L5 Failed CI uchun): <= o'rniga < yozilgan (oxirgi qoldiq berilmay qoladi)
-    return requested_qty < stock_qty
+    return requested_qty <= stock_qty
 
 
 def get_payment_status(total_cost, paid_amount) -> str:
